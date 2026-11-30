@@ -1,12 +1,12 @@
 {
-    "Date": "Fri, 27 Nov 2026 18:19:56 GMT",
+    "Date": "Mon, 30 Nov 2026 21:33:31 GMT",
     "Content-Type": "application/json",
     "Content-Length": "110",
     "Connection": "keep-alive",
-    "x-amzn-RequestId": "1790e8b6-b506-47f8-9937-9ad212d16a77",
+    "x-amzn-RequestId": "f4949196-30b6-47c0-b074-41ca65dc1830",
     "access-control-allow-origin": "*",
     "access-control-allow-headers": "*",
     "x-amzn-ErrorType": "AccessDeniedException",
-    "x-amz-apigw-id": "Hgx4AHn5oAMFQqA=",
-    "X-Amzn-Trace-Id": "Root=1-6b09c9cc-097f32b338cbd3f061c647fe"
+    "x-amz-apigw-id": "HrHCzEE4oAMF2UA=",
+    "X-Amzn-Trace-Id": "Root=1-6b0debab-2d55651276ec946514995aca"
 }
