@@ -1,11 +1,11 @@
 {
     "Authorization": "null",
-    "idempotency-key": "3f99a5c7-4b95-45c8-b9c4-24340aa71ed9",
+    "idempotency-key": "8c8c24a1-baff-4fb8-b268-0908e45679b7",
     "Content-Type": "application/json",
     "User-Agent": "PostmanRuntime/7.39.1",
     "Accept": "*/*",
     "Cache-Control": "no-cache",
-    "Postman-Token": "e3e727a9-3c97-43ed-a39e-d81031408f34",
+    "Postman-Token": "d1c24fff-5fdf-4bfd-964c-e371c2c2e4a0",
     "Host": "sandbox-api.stefanini-spark.com",
     "Accept-Encoding": "gzip, deflate, br",
     "Connection": "keep-alive",
