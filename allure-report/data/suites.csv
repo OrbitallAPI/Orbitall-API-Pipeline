@@ -1,4 +1,5 @@
 "DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","78","Get Key","Pix Pipeline","2026-12-03","passed","2026-12-03","","Transaction - PIX","",""
 "Valores para descrição
 // AM05 || FR01 || AM09 || BE08
 
@@ -55,7 +56,9 @@ curl ""{{url_api}}/transactions"" \
     }
 }' 
 
-```","43","PIX Refund Cash-out Copy","Pix Pipeline","2026-12-02","passed","2026-12-02","","Transaction - PIX","",""
+```","72","PIX Refund Cash-out Copy","Pix Pipeline","2026-12-03","passed","2026-12-03","","Transaction - PIX","",""
+"","975","PIX Donation","Pix Pipeline","2026-12-03","passed","2026-12-03","","Transaction - PIX","",""
+"","388","AUTHORIZATION_Gerar_JWT_Token","Pix Pipeline","2026-12-03","failed","2026-12-03","","Autorizaçao","",""
 "``` curl
 curl ""{{url_api}}/transactions"" \
   -H 'Authorization: Token obtido em Authorizers' \
@@ -108,9 +111,7 @@ curl ""{{url_api}}/transactions"" \
       }
     }
 }' 
-```","56","PIX Cash-out UUID PIXDICT","Pix Pipeline","2026-12-02","passed","2026-12-02","","Transaction - PIX","",""
-"","966","PIX Donation","Pix Pipeline","2026-12-02","passed","2026-12-02","","Transaction - PIX","",""
-"","60","Get Key","Pix Pipeline","2026-12-02","passed","2026-12-02","","Transaction - PIX","",""
+```","72","PIX Cash-out UUID PIXDICT","Pix Pipeline","2026-12-03","passed","2026-12-03","","Transaction - PIX","",""
 "``` curl
 curl ""{{url_api}}/transactions"" \
   -H 'Authorization: Token obtido em Authorizers' \
@@ -163,5 +164,4 @@ curl ""{{url_api}}/transactions"" \
       }
     }
 }' 
-```","59","PIX Cash-out Normal","Pix Pipeline","2026-12-02","passed","2026-12-02","","Transaction - PIX","",""
-"","265","AUTHORIZATION_Gerar_JWT_Token","Pix Pipeline","2026-12-02","failed","2026-12-02","","Autorizaçao","",""
+```","80","PIX Cash-out Normal","Pix Pipeline","2026-12-03","passed","2026-12-03","","Transaction - PIX","",""
