@@ -1,0 +1,10 @@
+{
+    "Date": "Sat, 12 Dec 2026 01:43:48 GMT",
+    "Content-Type": "application/json",
+    "Content-Length": "16",
+    "Connection": "keep-alive",
+    "x-amzn-RequestId": "de2282c1-6a84-4b42-87dd-29270ea46314",
+    "x-amzn-ErrorType": "AuthorizerConfigurationException",
+    "x-amz-apigw-id": "IP8BWGZBIAMFzAw=",
+    "X-Amzn-Trace-Id": "Root=1-6b1ca6d4-38dacfaf7a927bd56f37cfda"
+}
